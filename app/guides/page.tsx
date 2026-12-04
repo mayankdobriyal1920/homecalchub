@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Breadcrumb from "@/components/layout/Breadcrumb";
+import AdSlot from "@/components/ads/AdSlot";
 import Link from "next/link";
 
 export const metadata: Metadata = {
@@ -80,6 +81,9 @@ export default function Page() {
             </li>
           ))}
         </ul>
+        <div className="mt-8">
+          <AdSlot />
+        </div>
       </div>
     </div>
   );

@@ -2,6 +2,7 @@ import React from "react";
 import Breadcrumb from "@/components/layout/Breadcrumb";
 import CalculatorCard from "@/components/calculator/CalculatorCard";
 import AssumptionNotice, { RelatedTools } from "@/components/calculator/AssumptionNotice";
+import AdSlot from "@/components/ads/AdSlot";
 
 export interface FaqItem {
   q: string;
@@ -68,6 +69,11 @@ export default function CalculatorPageTemplate({
       <Breadcrumb items={crumbs} />
 
       <div className="mt-6">{children}</div>
+
+      {/* Responsive ad banner */}
+      <div className="mt-8">
+        <AdSlot />
+      </div>
 
       {assumptions && (
         <section className="mt-8 glass rounded-2xl p-6">

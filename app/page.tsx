@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import AdSlot from "@/components/ads/AdSlot";
 
 export const metadata: Metadata = {
   title: { absolute: "Home Improvement Calculators | HomeCalcHub" },
@@ -127,6 +128,11 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* Responsive ad banner */}
+      <div className="mt-8">
+        <AdSlot />
+      </div>
 
       {/* Stats / trust strip */}
       <section className="mt-8 grid gap-3 sm:grid-cols-3">

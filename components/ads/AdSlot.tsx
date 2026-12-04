@@ -29,7 +29,8 @@ export default function AdSlot({ height = 250, slotId, testId, className }: AdSl
   const adRef = useRef<HTMLModElement>(null);
   const pushed = useRef(false);
 
-  const resolvedSlot = slotId || process.env.NEXT_PUBLIC_ADSENSE_SLOT_ID;
+  const resolvedSlot =
+    slotId || process.env.NEXT_PUBLIC_ADSENSE_SLOT_ID || "9214687527";
 
   useEffect(() => {
     setLoaded(true);
